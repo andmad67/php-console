@@ -17,6 +17,15 @@
             <p class="lead">This is a Console</p>
         </div>
     </div>
+    <div class="container">
+        <div class="row">
+           <div class="p-3 m-2 bg-primary text-white">
+            <?php
+            echo "hola";  
+            ?>
+           </div>
+        </div>   
+    </div>
     
       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
     <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
